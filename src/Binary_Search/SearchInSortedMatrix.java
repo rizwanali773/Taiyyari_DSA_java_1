@@ -17,7 +17,7 @@ public class SearchInSortedMatrix {
             }
         }
         int target;
-        System.out.print("Enter element to be found: ");
+        System.out.print("Enter element to search: ");
         target = sc.nextInt();
         int index = searchMatrix(matrix, target);
 
